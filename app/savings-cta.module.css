@@ -1,0 +1,106 @@
+.section {
+  padding: clamp(48px, 5vw, 72px) clamp(24px, 5.56vw, 80px);
+  background: white;
+}
+
+.banner {
+  position: relative;
+  isolation: isolate;
+  max-width: 1280px;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 24px;
+  background: linear-gradient(176deg, #4d40df 30%, #132343 100%);
+  color: white;
+}
+
+.copy {
+  position: relative;
+  z-index: 1;
+  width: min(53%, 680px);
+  padding: clamp(44px, 4.45vw, 64px) 0 clamp(44px, 4.3vw, 62px);
+  margin-left: clamp(36px, 5.76vw, 83px);
+}
+
+.copy h2 {
+  max-width: 11em;
+  margin: 0;
+  font-size: clamp(2rem, 3.333vw, 3rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.05em;
+}
+
+.copy p {
+  margin: 26px 0 24px;
+  font-size: clamp(1rem, 1.389vw, 1.25rem);
+  line-height: 1.5;
+}
+
+.button {
+  min-width: 170px;
+  min-height: 56px;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 100px;
+  background: #5145df;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  opacity: 1;
+}
+
+.artwork {
+  position: absolute;
+  right: clamp(24px, 6.11vw, 88px);
+  bottom: 0;
+  width: min(43.125%, 552px);
+}
+
+.artwork::before,
+.artwork::after {
+  position: absolute;
+  z-index: -1;
+  bottom: 12%;
+  left: 45%;
+  width: 75%;
+  aspect-ratio: 1;
+  border: 4px solid #574aed;
+  border-top-color: transparent;
+  border-left-color: #574aed80;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.artwork::after {
+  bottom: 20%;
+  left: 57%;
+  width: 63%;
+}
+
+.artwork img {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 820px) {
+  .copy {
+    width: auto;
+    margin: 0;
+    padding: 36px 24px 20px;
+  }
+
+  .copy h2 {
+    max-width: 13em;
+  }
+
+  .artwork {
+    position: relative;
+    right: auto;
+    width: min(100%, 460px);
+    margin-left: auto;
+    margin-right: clamp(12px, 4vw, 36px);
+  }
+}

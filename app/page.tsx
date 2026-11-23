@@ -7,6 +7,7 @@ import SavingsOptions from "./savings-options";
 import HowAjowaWorks from "./how-ajowa-works";
 import WhyAjowa from "./why-ajowa";
 import Faq from "./faq";
+import SavingsCta from "./savings-cta";
 
 const navigation: NavigationItem[] = [
   { label: "About Ajowa", href: "#about-ajowa" },
@@ -63,6 +64,7 @@ export default function Home() {
       <HowAjowaWorks />
       <WhyAjowa />
       <Faq />
+      <SavingsCta />
     </HomepageSections>
   );
 }
