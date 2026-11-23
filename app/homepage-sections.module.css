@@ -1,0 +1,18 @@
+@media (prefers-reduced-motion: no-preference) {
+  .growIn {
+    transform-origin: center top;
+    animation: section-grow 1200ms cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+}
+
+@keyframes section-grow {
+  from {
+    transform: translateY(20px) scale(0.95);
+    opacity: 0.82;
+  }
+
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}

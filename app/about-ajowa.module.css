@@ -8,40 +8,6 @@
   padding: 80px clamp(24px, 4.86vw, 70px) 80px clamp(24px, 6.945vw, 100px);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .content.reveal {
-    animation: reveal-content 620ms cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
-  .visual.reveal {
-    animation: reveal-visual 840ms cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-}
-
-@media (min-width: 921px) and (prefers-reduced-motion: no-preference) {
-  .visual.reveal {
-    animation-delay: 130ms;
-  }
-}
-
-@keyframes reveal-content {
-  from {
-    transform: translateY(28px);
-    opacity: 0;
-  }
-}
-
-@keyframes reveal-visual {
-  from {
-    transform: translateY(52px) scale(0.92);
-    opacity: 0;
-  }
-
-  73% {
-    transform: translateY(-3px) scale(1.008);
-  }
-}
-
 .content {
   display: flex;
   flex-direction: column;

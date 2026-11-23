@@ -1,3 +1,4 @@
+import HomepageSections from "./homepage-sections";
 import Image from "next/image";
 import styles from "./hero.module.css";
 import MobileMenu, { type NavigationItem } from "./mobile-menu";
@@ -13,7 +14,7 @@ const navigation: NavigationItem[] = [
 
 export default function Home() {
   return (
-    <main>
+    <HomepageSections>
       <section className={styles.hero} aria-labelledby="hero-title">
         <Image
           src="/images/ajowa-hero.webp"
@@ -56,6 +57,6 @@ export default function Home() {
       </section>
       <AboutAjowa />
       <SavingsOptions />
-    </main>
+    </HomepageSections>
   );
 }
