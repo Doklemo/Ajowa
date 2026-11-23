@@ -1,4 +1,5 @@
 import Image from "next/image";
+import FooterWordmark from "./footer-wordmark";
 import styles from "./site-footer.module.css";
 
 type FooterLink = { label: string; href?: string };
@@ -62,7 +63,7 @@ export default function SiteFooter() {
             ))}
           </nav>
         </div>
-        <Image className={styles.wordmark} src="/images/ajowa-footer-wordmark.svg" alt="" width={946} height={200} />
+        <FooterWordmark />
         <p className={styles.copyright}>© 2026 Ajowa. All rights reserved.</p>
       </div>
     </footer>

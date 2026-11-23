@@ -89,10 +89,73 @@
 }
 
 .wordmark {
-  display: block;
+  --roll-duration: 2.5s;
+  --roll-easing: cubic-bezier(0.42, 0, 0.24, 1);
+  position: relative;
   width: min(100%, 946px);
-  height: auto;
   margin: 32px auto 36px;
+}
+
+.letters {
+  display: block;
+  width: 100%;
+  height: auto;
+  clip-path: inset(0 0 0 26%);
+}
+
+.symbolTrack {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* This square isolates the symbol in the 946 × 200 source artwork. */
+.symbol {
+  position: absolute;
+  inset: 0 auto 0 2.5%;
+  width: 21.5%;
+  overflow: hidden;
+}
+
+.symbol img {
+  display: block;
+  width: calc(100% / 0.215);
+  max-width: none;
+  height: 100%;
+  margin-left: calc(-100% * 0.025 / 0.215);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wordmark[data-motion="waiting"] {
+    visibility: hidden;
+  }
+
+  .wordmark[data-motion="rolling"] .letters {
+    animation: revealLetters var(--roll-duration) var(--roll-easing) both;
+  }
+
+  .wordmark[data-motion="rolling"] .symbolTrack {
+    animation: rollAcross var(--roll-duration) var(--roll-easing) both;
+  }
+
+  .wordmark[data-motion="rolling"] .symbol {
+    animation: spinSymbol var(--roll-duration) var(--roll-easing) both;
+  }
+}
+
+@keyframes revealLetters {
+  from { clip-path: inset(0 0 0 94%); }
+  to { clip-path: inset(0 0 0 26%); }
+}
+
+@keyframes rollAcross {
+  from { transform: translateX(68%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes spinSymbol {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0); }
 }
 
 .copyright {
