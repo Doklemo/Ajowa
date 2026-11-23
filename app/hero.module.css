@@ -132,10 +132,21 @@
   }
 
   .mobileMenu summary {
-    padding: 10px 16px;
-    border: 1px solid currentColor;
-    border-radius: 100px;
+    display: grid;
+    min-width: 44px;
+    min-height: 44px;
+    place-items: center;
+    list-style: none;
     cursor: pointer;
+  }
+
+  .mobileMenu summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .mobileMenu summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
   }
 
   .mobileMenu nav {
@@ -168,7 +179,7 @@
     background: linear-gradient(180deg, rgb(12 28 42 / 45%), rgb(12 28 42 / 76%));
   }
 
-  .header img {
+  .header > a img {
     width: 122px;
     height: auto;
   }
