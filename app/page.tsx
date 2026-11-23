@@ -5,6 +5,7 @@ import MobileMenu, { type NavigationItem } from "./mobile-menu";
 import AboutAjowa from "./about-ajowa";
 import SavingsOptions from "./savings-options";
 import HowAjowaWorks from "./how-ajowa-works";
+import WhyAjowa from "./why-ajowa";
 
 const navigation: NavigationItem[] = [
   { label: "About Ajowa", href: "#about-ajowa" },
@@ -59,6 +60,7 @@ export default function Home() {
       <AboutAjowa />
       <SavingsOptions />
       <HowAjowaWorks />
+      <WhyAjowa />
     </HomepageSections>
   );
 }
