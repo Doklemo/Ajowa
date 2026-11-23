@@ -19,8 +19,11 @@ export default function HomepageSections({ children }: { children: ReactNode }) 
       }
     }, { rootMargin: "0px 0px -120px 0px" });
 
-    for (const section of main.querySelectorAll(":scope > section:not([data-skip-scroll-reveal])")) {
-      observer.observe(section);
+    const revealTargets = main.querySelectorAll(
+      ":scope > section:not([data-skip-scroll-reveal]), [data-scroll-reveal]",
+    );
+    for (const target of revealTargets) {
+      observer.observe(target);
     }
 
     return () => observer.disconnect();

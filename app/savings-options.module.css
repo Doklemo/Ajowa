@@ -188,3 +188,28 @@
     z-index: 1;
   }
 }
+
+@supports (animation-timeline: view()) and (timeline-scope: --travel-card) {
+  @media (prefers-reduced-motion: no-preference) {
+    .stack {
+      timeline-scope: --travel-card;
+    }
+
+    .stack > .rotation {
+      transform-origin: center bottom;
+      animation: settle-behind linear both;
+      animation-timeline: --travel-card;
+      animation-range: entry 5% entry 80%;
+    }
+
+    .stack > .travel {
+      view-timeline-name: --travel-card;
+    }
+  }
+}
+
+@keyframes settle-behind {
+  to {
+    transform: translateY(-8px) scale(0.975);
+  }
+}

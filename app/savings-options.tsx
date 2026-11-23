@@ -31,9 +31,9 @@ const options = [
 
 export default function SavingsOptions() {
   return (
-    <section id="savings-options" className={styles.section} aria-labelledby="savings-title">
+    <section data-skip-scroll-reveal id="savings-options" className={styles.section} aria-labelledby="savings-title">
       <div className={styles.inner}>
-        <header className={styles.intro}>
+        <header className={styles.intro} data-scroll-reveal>
           <h2 id="savings-title">Two Ways to Save.<br />One Shared Purpose</h2>
           <p>Different savings goals require different approaches. Ajowa supports two types of savings circles, giving you the flexibility to choose the arrangement that works for your group.</p>
         </header>
