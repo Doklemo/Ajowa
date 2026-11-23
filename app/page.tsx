@@ -2,11 +2,12 @@ import Image from "next/image";
 import styles from "./hero.module.css";
 import MobileMenu, { type NavigationItem } from "./mobile-menu";
 import AboutAjowa from "./about-ajowa";
+import SavingsOptions from "./savings-options";
 
 const navigation: NavigationItem[] = [
   { label: "About Ajowa", href: "#about-ajowa" },
-  { label: "Rotation Savings" },
-  { label: "Travel-goal Savings" },
+  { label: "Rotation Savings", href: "#rotation-savings" },
+  { label: "Travel-goal Savings", href: "#travel-goal-savings" },
   { label: "FAQs & Contact" },
 ];
 
@@ -54,6 +55,7 @@ export default function Home() {
         </div>
       </section>
       <AboutAjowa />
+      <SavingsOptions />
     </main>
   );
 }

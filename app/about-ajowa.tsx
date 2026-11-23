@@ -37,7 +37,7 @@ export default function AboutAjowa() {
             digital experience. With Ajowa, you can organise a savings circle, invite people
             to participate, agree on contribution schedules and keep track of the circle’s progress.
           </p>
-          <button type="button" className={styles.cta} disabled>Explore Ajowa</button>
+          <a className={styles.cta} href="#savings-options">Explore Ajowa</a>
         </div>
       </div>
       <div className={styles.visual}>
