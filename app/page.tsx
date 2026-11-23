@@ -4,6 +4,7 @@ import styles from "./hero.module.css";
 import MobileMenu, { type NavigationItem } from "./mobile-menu";
 import AboutAjowa from "./about-ajowa";
 import SavingsOptions from "./savings-options";
+import HowAjowaWorks from "./how-ajowa-works";
 
 const navigation: NavigationItem[] = [
   { label: "About Ajowa", href: "#about-ajowa" },
@@ -51,12 +52,13 @@ export default function Home() {
           </p>
           <div className={styles.actions}>
             <button type="button" className={styles.primary} disabled>Download the App</button>
-            <a className={styles.secondary} href="#about-ajowa">Discover How it Works</a>
+            <a className={styles.secondary} href="#how-ajowa-works">Discover How it Works</a>
           </div>
         </div>
       </section>
       <AboutAjowa />
       <SavingsOptions />
+      <HowAjowaWorks />
     </HomepageSections>
   );
 }
