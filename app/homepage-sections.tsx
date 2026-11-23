@@ -19,7 +19,7 @@ export default function HomepageSections({ children }: { children: ReactNode }) 
       }
     });
 
-    for (const section of main.querySelectorAll(":scope > section")) {
+    for (const section of main.querySelectorAll(":scope > section:not([data-skip-scroll-reveal])")) {
       observer.observe(section);
     }
 

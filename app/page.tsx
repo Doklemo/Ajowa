@@ -15,7 +15,7 @@ const navigation: NavigationItem[] = [
 export default function Home() {
   return (
     <HomepageSections>
-      <section className={styles.hero} aria-labelledby="hero-title">
+      <section data-skip-scroll-reveal className={styles.hero} aria-labelledby="hero-title">
         <Image
           src="/images/ajowa-hero.webp"
           className={styles.photo}
