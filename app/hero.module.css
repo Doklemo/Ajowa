@@ -107,8 +107,109 @@
   color: #344054;
 }
 
-.mobileMenu {
+.menuTrigger {
   display: none;
+}
+
+.menuTrigger,
+.menuClose {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  place-items: center;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.menuTrigger:focus-visible,
+.menuClose:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.menuOverlay {
+  --menu-gutter: clamp(24px, 7vw, 64px);
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  background: white;
+  color: #17171b;
+}
+
+:global(body):has(.menuOverlay[open]) {
+  overflow: hidden;
+}
+
+.menuHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px calc(var(--menu-gutter) - 14px) 9px var(--menu-gutter);
+  border-bottom: 1px solid #ececef;
+}
+
+.menuHeader img {
+  width: clamp(108px, 27vw, 152px);
+  height: auto;
+  filter: brightness(0);
+}
+
+.menuClose {
+  display: grid;
+}
+
+.menuClose span,
+.menuClose span::before,
+.menuClose span::after {
+  width: 18px;
+}
+
+.menuClose span {
+  position: relative;
+  height: 18px;
+}
+
+.menuClose span::before,
+.menuClose span::after {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 1.5px;
+  border-radius: 1px;
+  background: currentColor;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.menuClose span::after {
+  transform: rotate(-45deg);
+}
+
+.menuLinks {
+  padding: 20px var(--menu-gutter) 32px;
+}
+
+.menuLinks > * {
+  display: block;
+  padding: 24px 0;
+  font-size: clamp(1.375rem, 6vw, 2rem);
+  line-height: 1.35;
+}
+
+.menuLinks > * + * {
+  border-top: 1px solid #ececef;
 }
 
 @media (max-width: 920px) {
@@ -117,7 +218,7 @@
   }
 
   .desktopNav,
-  .header > button {
+  .header > .primary {
     display: none;
   }
 
@@ -125,40 +226,8 @@
     grid-template-columns: 1fr auto;
   }
 
-  .mobileMenu {
-    display: block;
-    position: relative;
-    z-index: 1;
-  }
-
-  .mobileMenu summary {
+  .menuTrigger {
     display: grid;
-    min-width: 44px;
-    min-height: 44px;
-    place-items: center;
-    list-style: none;
-    cursor: pointer;
-  }
-
-  .mobileMenu summary::-webkit-details-marker {
-    display: none;
-  }
-
-  .mobileMenu summary:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
-  }
-
-  .mobileMenu nav {
-    position: absolute;
-    top: calc(100% + 10px);
-    right: 0;
-    display: grid;
-    gap: 16px;
-    width: max-content;
-    padding: 18px;
-    border-radius: 16px;
-    background: #25384c;
   }
 
   .photo {

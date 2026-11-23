@@ -1,5 +1,6 @@
 import Image from "next/image";
 import styles from "./hero.module.css";
+import MobileMenu from "./mobile-menu";
 
 const navigation = [
   "About Ajowa",
@@ -34,16 +35,7 @@ export default function Home() {
 
           <button type="button" className={styles.primary} disabled>Get the app</button>
 
-          <details className={styles.mobileMenu}>
-            <summary aria-label="Menu">
-              <Image src="/images/menu.svg" alt="" width={24} height={24} />
-            </summary>
-            <nav aria-label="Mobile navigation">
-              {navigation.map((label) => (
-                <span key={label} role="link" aria-disabled="true">{label}</span>
-              ))}
-            </nav>
-          </details>
+          <MobileMenu navigation={navigation} />
         </header>
 
         <div className={styles.content}>
