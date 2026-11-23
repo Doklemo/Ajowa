@@ -7,12 +7,12 @@ type FooterLink = { label: string; href?: string };
 const groups: { title: string; links: FooterLink[] }[] = [
   { title: "Explore", links: [
     { label: "Home", href: "/" },
-    { label: "About Ajowa", href: "#about-ajowa" },
-    { label: "FAQs & Contact", href: "#faqs" },
+    { label: "About Ajowa", href: "/about-ajowa" },
+    { label: "FAQs & Contact", href: "/#faqs" },
   ] },
   { title: "Saving Options", links: [
-    { label: "Rotation Savings", href: "#rotation-savings" },
-    { label: "Travel Goal Savings", href: "#travel-goal-savings" },
+    { label: "Rotation Savings", href: "/#rotation-savings" },
+    { label: "Travel Goal Savings", href: "/#travel-goal-savings" },
   ] },
   { title: "Legal", links: [
     { label: "Terms of Service" },

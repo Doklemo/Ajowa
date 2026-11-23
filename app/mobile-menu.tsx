@@ -4,9 +4,9 @@ import Image from "next/image";
 import { useEffect, useRef } from "react";
 import styles from "./hero.module.css";
 
-export type NavigationItem = { label: string; href?: string };
+export type NavigationItem = { label: string; href: string };
 
-export default function MobileMenu({ navigation }: { navigation: NavigationItem[] }) {
+export default function MobileMenu({ navigation, currentPage }: { navigation: NavigationItem[]; currentPage?: string }) {
   const dialog = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
@@ -48,8 +48,7 @@ export default function MobileMenu({ navigation }: { navigation: NavigationItem[
         </div>
         <nav className={styles.menuLinks} aria-label="Mobile navigation">
           {navigation.map(({ label, href }) => (
-            href ? <a key={label} href={href} onClick={() => dialog.current?.close()}>{label}</a>
-              : <span key={label} role="link" aria-disabled="true">{label}</span>
+            <a key={label} href={href} aria-current={href === currentPage ? "page" : undefined} onClick={() => dialog.current?.close()}>{label}</a>
           ))}
         </nav>
       </dialog>

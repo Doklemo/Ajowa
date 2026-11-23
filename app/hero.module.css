@@ -289,3 +289,13 @@
     box-sizing: border-box;
   }
 }
+
+.desktopNav a[aria-current="page"],
+.menuLinks a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.desktopNav a[aria-current="page"] {
+  color: #dcff48;
+}
