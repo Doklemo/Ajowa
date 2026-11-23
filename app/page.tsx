@@ -6,12 +6,13 @@ import AboutAjowa from "./about-ajowa";
 import SavingsOptions from "./savings-options";
 import HowAjowaWorks from "./how-ajowa-works";
 import WhyAjowa from "./why-ajowa";
+import Faq from "./faq";
 
 const navigation: NavigationItem[] = [
   { label: "About Ajowa", href: "#about-ajowa" },
   { label: "Rotation Savings", href: "#rotation-savings" },
   { label: "Travel-goal Savings", href: "#travel-goal-savings" },
-  { label: "FAQs & Contact" },
+  { label: "FAQs & Contact", href: "#faqs" },
 ];
 
 export default function Home() {
@@ -61,6 +62,7 @@ export default function Home() {
       <SavingsOptions />
       <HowAjowaWorks />
       <WhyAjowa />
+      <Faq />
     </HomepageSections>
   );
 }
