@@ -7,8 +7,8 @@
 
 @keyframes section-grow {
   from {
-    transform: translateY(20px) scale(0.95);
-    opacity: 0.82;
+    transform: translateY(32px) scale(0.92);
+    opacity: 0.65;
   }
 
   to {

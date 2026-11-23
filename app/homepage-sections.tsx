@@ -17,7 +17,7 @@ export default function HomepageSections({ children }: { children: ReactNode }) 
         target.classList.add(styles.growIn);
         observer.unobserve(target);
       }
-    });
+    }, { rootMargin: "0px 0px -120px 0px" });
 
     for (const section of main.querySelectorAll(":scope > section:not([data-skip-scroll-reveal])")) {
       observer.observe(section);
