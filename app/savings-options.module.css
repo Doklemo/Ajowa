@@ -172,3 +172,19 @@
     gap: 10px;
   }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .stack {
+    isolation: isolate;
+  }
+
+  .stack > .rotation {
+    position: sticky;
+    top: min(24px, calc(100svh - var(--first-card-height) - 32px));
+  }
+
+  .stack > .travel {
+    position: relative;
+    z-index: 1;
+  }
+}

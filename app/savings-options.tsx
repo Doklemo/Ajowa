@@ -1,3 +1,4 @@
+import SavingsCardStack from "./savings-card-stack";
 import Image from "next/image";
 import styles from "./savings-options.module.css";
 
@@ -36,31 +37,33 @@ export default function SavingsOptions() {
           <h2 id="savings-title">Two Ways to Save.<br />One Shared Purpose</h2>
           <p>Different savings goals require different approaches. Ajowa supports two types of savings circles, giving you the flexibility to choose the arrangement that works for your group.</p>
         </header>
-        {options.map(({ id, label, title, description, features, image }) => {
-          const isRotation = id === "rotation-savings";
-          return (
-            <article key={id} id={id} className={`${styles.card} ${isRotation ? styles.rotation : styles.travel}`} aria-labelledby={`${id}-title`}>
-              <div className={styles.copy}>
-                <div>
-                  <p className={styles.label}>{label}</p>
-                  <h3 id={`${id}-title`}>{title[0]}<br />{title[1]}</h3>
+        <SavingsCardStack>
+          {options.map(({ id, label, title, description, features, image }) => {
+            const isRotation = id === "rotation-savings";
+            return (
+              <article key={id} id={id} className={`${styles.card} ${isRotation ? styles.rotation : styles.travel}`} aria-labelledby={`${id}-title`}>
+                <div className={styles.copy}>
+                  <div>
+                    <p className={styles.label}>{label}</p>
+                    <h3 id={`${id}-title`}>{title[0]}<br />{title[1]}</h3>
+                  </div>
+                  <div>
+                    <p className={styles.description}>{description}</p>
+                    <ul className={styles.features}>
+                      {features.map((feature) => <li key={feature}>{feature}</li>)}
+                    </ul>
+                    <button type="button" className={styles.cta} disabled>
+                      {isRotation ? "Explore Rotation Savings" : "Explore Travel-goal Savings"}
+                    </button>
+                  </div>
                 </div>
-                <div>
-                  <p className={styles.description}>{description}</p>
-                  <ul className={styles.features}>
-                    {features.map((feature) => <li key={feature}>{feature}</li>)}
-                  </ul>
-                  <button type="button" className={styles.cta} disabled>
-                    {isRotation ? "Explore Rotation Savings" : "Explore Travel-goal Savings"}
-                  </button>
+                <div className={styles.visual}>
+                  <Image src={`/images/${id}.png`} {...image} />
                 </div>
-              </div>
-              <div className={styles.visual}>
-                <Image src={`/images/${id}.png`} {...image} />
-              </div>
-            </article>
-          );
-        })}
+              </article>
+            );
+          })}
+        </SavingsCardStack>
       </div>
     </section>
   );
