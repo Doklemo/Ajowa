@@ -10,14 +10,17 @@ export default function AboutAjowa() {
   useEffect(() => {
     const section = sectionRef.current;
     if (!section || !("IntersectionObserver" in window)) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.intersectionRatio < 0.12) return;
-      section.classList.add(styles.growIn);
-      observer.disconnect();
-    }, { threshold: 0.12 });
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add(styles.reveal);
+        observer.unobserve(entry.target);
+      }
+    });
 
-    observer.observe(section);
+    for (const panel of section.children) observer.observe(panel);
     return () => observer.disconnect();
   }, []);
 

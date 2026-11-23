@@ -9,21 +9,36 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .growIn {
-    transform-origin: center top;
-    animation: grow-in 560ms cubic-bezier(0.22, 1, 0.36, 1);
+  .content.reveal {
+    animation: reveal-content 620ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .visual.reveal {
+    animation: reveal-visual 840ms cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 }
 
-@keyframes grow-in {
+@media (min-width: 921px) and (prefers-reduced-motion: no-preference) {
+  .visual.reveal {
+    animation-delay: 130ms;
+  }
+}
+
+@keyframes reveal-content {
   from {
-    transform: scale(0.975);
-    opacity: 0.88;
+    transform: translateY(28px);
+    opacity: 0;
+  }
+}
+
+@keyframes reveal-visual {
+  from {
+    transform: translateY(52px) scale(0.92);
+    opacity: 0;
   }
 
-  to {
-    transform: scale(1);
-    opacity: 1;
+  73% {
+    transform: translateY(-3px) scale(1.008);
   }
 }
 
