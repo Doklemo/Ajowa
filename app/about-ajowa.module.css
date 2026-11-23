@@ -8,6 +8,25 @@
   padding: 80px clamp(24px, 4.86vw, 70px) 80px clamp(24px, 6.945vw, 100px);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .growIn {
+    transform-origin: center top;
+    animation: grow-in 560ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+@keyframes grow-in {
+  from {
+    transform: scale(0.975);
+    opacity: 0.88;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
 .content {
   display: flex;
   flex-direction: column;

@@ -1,9 +1,28 @@
+"use client";
+
 import Image from "next/image";
+import { useEffect, useRef } from "react";
 import styles from "./about-ajowa.module.css";
 
 export default function AboutAjowa() {
+  const sectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section || !("IntersectionObserver" in window)) return;
+
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.intersectionRatio < 0.12) return;
+      section.classList.add(styles.growIn);
+      observer.disconnect();
+    }, { threshold: 0.12 });
+
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section id="about-ajowa" className={styles.section} aria-labelledby="about-ajowa-title">
+    <section ref={sectionRef} id="about-ajowa" className={styles.section} aria-labelledby="about-ajowa-title">
       <div className={styles.content}>
         <h2 id="about-ajowa-title">A Smarter Way to Save Together</h2>
         <div>
