@@ -11,16 +11,17 @@ export default function FooterWordmark() {
 
   useEffect(() => {
     const element = wordmark.current;
-    if (!element || !("IntersectionObserver" in window)) return;
+    const footer = element?.closest("footer");
+    if (!element || !footer || !("IntersectionObserver" in window)) return;
 
     const observer = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
       element.dataset.motion = "rolling";
       observer.disconnect();
-    }, { threshold: 0.55 });
+    });
 
     element.dataset.motion = "waiting";
-    observer.observe(element);
+    observer.observe(footer);
     return () => observer.disconnect();
   }, []);
 
