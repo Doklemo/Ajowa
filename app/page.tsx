@@ -1,12 +1,13 @@
 import Image from "next/image";
 import styles from "./hero.module.css";
-import MobileMenu from "./mobile-menu";
+import MobileMenu, { type NavigationItem } from "./mobile-menu";
+import AboutAjowa from "./about-ajowa";
 
-const navigation = [
-  "About Ajowa",
-  "Rotation Savings",
-  "Travel-goal Savings",
-  "FAQs & Contact",
+const navigation: NavigationItem[] = [
+  { label: "About Ajowa", href: "#about-ajowa" },
+  { label: "Rotation Savings" },
+  { label: "Travel-goal Savings" },
+  { label: "FAQs & Contact" },
 ];
 
 export default function Home() {
@@ -28,8 +29,9 @@ export default function Home() {
           </a>
 
           <nav className={styles.desktopNav} aria-label="Main navigation">
-            {navigation.map((label) => (
-              <span key={label} role="link" aria-disabled="true">{label}</span>
+            {navigation.map(({ label, href }) => (
+              href ? <a key={label} href={href}>{label}</a>
+                : <span key={label} role="link" aria-disabled="true">{label}</span>
             ))}
           </nav>
 
@@ -47,10 +49,11 @@ export default function Home() {
           </p>
           <div className={styles.actions}>
             <button type="button" className={styles.primary} disabled>Download the App</button>
-            <button type="button" className={styles.secondary} disabled>Discover How it Works</button>
+            <a className={styles.secondary} href="#about-ajowa">Discover How it Works</a>
           </div>
         </div>
       </section>
+      <AboutAjowa />
     </main>
   );
 }
