@@ -1,0 +1,29 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_384_9581" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="8" y="3" width="31" height="34">
+<path d="M37.5605 18.0005C39.1465 18.8733 39.1465 21.1267 37.5605 21.9995L12.1953 35.9573C10.6506 36.8073 8.75 35.7043 8.75 33.9578L8.75 6.04217C8.75 4.29572 10.6506 3.19268 12.1953 4.04269L37.5605 18.0005Z" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask0_384_9581)">
+<path d="M9.54341 35.683L25.3654 19.7721L9.80398 4.12329C9.18317 4.52127 8.75 5.20838 8.75 6.04213V33.9578C8.75 34.6691 9.06529 35.2737 9.54341 35.683Z" fill="url(#paint0_linear_384_9581)"/>
+<path d="M37.5603 18.0006C39.1463 18.8733 39.1463 21.1268 37.5603 21.9995L31.1612 25.5208L25.3652 19.7721L30.8656 14.3167L37.5603 18.0006Z" fill="url(#paint1_linear_384_9581)"/>
+<path d="M31.1614 25.5207L25.3655 19.772L9.54346 35.6829C10.2392 36.2787 11.2799 36.461 12.1954 35.9572L31.1614 25.5207Z" fill="url(#paint2_linear_384_9581)"/>
+<path d="M9.8042 4.12331L25.3656 19.7721L30.866 14.3166L12.1955 4.04269C11.3883 3.59848 10.4838 3.68766 9.8042 4.12331Z" fill="url(#paint3_linear_384_9581)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_384_9581" x1="19.5962" y1="13.5922" x2="8.83882" y2="24.438" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00C3FF"/>
+<stop offset="1" stop-color="#1BE2FA"/>
+</linearGradient>
+<linearGradient id="paint1_linear_384_9581" x1="25.3652" y1="19.7722" x2="39.6729" y2="19.7722" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFCE00"/>
+<stop offset="1" stop-color="#FFEA00"/>
+</linearGradient>
+<linearGradient id="paint2_linear_384_9581" x1="9.21165" y1="37.6251" x2="28.2438" y2="22.3667" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DE2453"/>
+<stop offset="1" stop-color="#FE3944"/>
+</linearGradient>
+<linearGradient id="paint3_linear_384_9581" x1="10.1348" y1="2.37671" x2="28.247" y2="17.1706" gradientUnits="userSpaceOnUse">
+<stop stop-color="#11D574"/>
+<stop offset="1" stop-color="#01F176"/>
+</linearGradient>
+</defs>
+</svg>
