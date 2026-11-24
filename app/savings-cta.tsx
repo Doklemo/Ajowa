@@ -10,6 +10,10 @@ const content = {
     title: "Ready to Organise Your Rotation Savings Circle?",
     description: "Bring your group together, agree on your contribution arrangements and manage your rotation through Ajowa.",
   },
+  travel: {
+    title: "Whatever the Goal, Start with a Plan.",
+    description: "Bring your group together and start working towards a shared financial target.",
+  },
   about: {
     title: "Let’s Make Saving Together Easier",
     description: "Whether you are starting a savings circle with people you already know or looking to participate in an available community circle, Ajowa gives you a structured way to get started.",

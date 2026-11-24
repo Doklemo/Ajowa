@@ -3,6 +3,7 @@ import Image from "next/image";
 import HomepageSections from "../homepage-sections";
 import heroStyles from "../hero.module.css";
 import audienceStyles from "../savings-audience.module.css";
+import SavingsCta from "../savings-cta";
 import stepsStyles from "../savings-steps.module.css";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
@@ -179,6 +180,7 @@ export default function TravelGoalSavingsPage() {
             The best choice depends on what your group wants to achieve.
           </p>
         </section>
+        <SavingsCta variant="travel" />
       </HomepageSections>
       <SiteFooter />
     </>
