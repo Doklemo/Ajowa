@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import CoreValues from "./core-values";
 import HomepageSections from "../homepage-sections";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
@@ -84,6 +85,7 @@ export default function AboutAjowaPage() {
             </article>
           </div>
         </section>
+        <CoreValues />
       </HomepageSections>
       <SiteFooter />
     </>

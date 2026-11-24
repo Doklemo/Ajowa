@@ -1,0 +1,121 @@
+.section {
+  --card-gap: 24px;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding: clamp(48px, 5.56vw, 80px) clamp(24px, 5.56vw, 80px);
+  color: #1b2637;
+}
+
+.header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: clamp(28px, 3.47vw, 50px);
+}
+
+.header p {
+  margin: 0 0 6px;
+  color: #404959;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: clamp(32px, 3.333vw, 48px);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.pause {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pause input {
+  accent-color: #4e40e0;
+}
+
+.viewport {
+  container-type: inline-size;
+  overflow: clip;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: scrollCards 38s linear infinite;
+}
+
+.section:has(.pause input:checked) .track,
+.viewport:hover .track,
+.viewport:focus-visible .track {
+  animation-play-state: paused;
+}
+
+.cards {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(100cqw, clamp(280px, calc((100cqw - 48px) / 3), 411px));
+  gap: var(--card-gap);
+  margin: 0;
+  padding: 0 var(--card-gap) 0 0;
+  list-style: none;
+}
+
+.cards li {
+  box-sizing: border-box;
+  min-height: 231px;
+  padding: 24px;
+  border-radius: 24px;
+  background: var(--card-bg);
+}
+
+.cards h3 {
+  margin: 0 0 14px;
+  color: var(--card-title);
+  font-size: 24px;
+  font-weight: 750;
+}
+
+.cards p {
+  margin: 0;
+  color: #596577;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.transparency { --card-bg: #ecebfc; --card-title: #5140ec; }
+.accountability { --card-bg: #f4fdda; --card-title: #637e00; }
+.community { --card-bg: #dfebf7; --card-title: #0c2137; }
+.simplicity { --card-bg: #fee7df; --card-title: #a93815; }
+.structure { --card-bg: #e1f9ef; --card-title: #08764b; }
+
+@keyframes scrollCards {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viewport {
+    overflow-x: auto;
+  }
+
+  .track {
+    animation: none;
+  }
+
+  .cards {
+    padding-inline-end: 0;
+  }
+
+  .cards[aria-hidden],
+  .pause {
+    display: none;
+  }
+}
