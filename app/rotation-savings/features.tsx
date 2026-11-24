@@ -4,32 +4,38 @@ const features = [
   {
     title: "Fixed Contribution Amount",
     description: "Members follow the contribution amount established when the circle is created.",
-    icon: "M4 7h16v10H4z M8 12h.01 M16 12h.01 M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4z",
+    tone: "lavender",
+    icon: "M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z M6 12h.01 M18 12h.01 M14 12a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z",
   },
   {
     title: "Agreed Contribution Frequency",
     description: "The circle operates according to its defined contribution schedule.",
-    icon: "M5 6h14v14H5z M8 4v4 M16 4v4 M5 10h14 M8 14h2 M14 14h2 M8 17h2",
+    tone: "lime",
+    icon: "M16 2v4 M8 2v4 M3 10h18 M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z M10 16l2 2 4-4",
   },
   {
     title: "Predetermined Payout Order",
     description: "Members can see the agreed order in which payouts are scheduled.",
-    icon: "M9 6h11 M9 12h11 M9 18h11 M4 6h.01 M4 12h.01 M4 18h.01",
+    tone: "blue",
+    icon: "M10 6h11 M10 12h11 M10 18h11 M4 6h.01 M4 12h.01 M4 18h.01",
   },
   {
     title: "Contribution Tracking",
     description: "Members can follow contribution records and payment statuses within their circle.",
-    icon: "M8 5H5v15h14V5h-3 M8 4h8v4H8z M8 14l3 3 5-5",
+    tone: "mint",
+    icon: "M9 5H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3 M10 2h4a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z M9 14l2 2 4-4",
   },
   {
     title: "Payout History",
     description: "Payout information is recorded so members can follow the progress of the rotation.",
-    icon: "M4 11a8 8 0 1 1 2 6 M4 6v5h5 M12 8v4l3 2",
+    tone: "peach",
+    icon: "M3 12a9 9 0 1 1 2.6 6.4 M3 4v8h8 M12 7v5l3 2",
   },
   {
     title: "Circle Administration",
     description: "Administrators can monitor contributions, manage members, review join requests and oversee their circle.",
-    icon: "M9 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2 M16 6a3 3 0 0 1 0 6 M21 20v-2a4 4 0 0 0-3-4",
+    tone: "rose",
+    icon: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M22 21v-2a4 4 0 0 0-3-3.9 M16 3.1a4 4 0 0 1 0 7.8 M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z",
   },
 ];
 
@@ -50,8 +56,8 @@ export default function RotationFeatures() {
               <div className={styles.previewDetails}><span>10 members</span><span>7 of 10 rounds completed</span></div>
             </div>
           </article>
-          {features.map(({ title, description, icon }) => (
-            <article className={styles.card} key={title}>
+          {features.map(({ title, description, icon, tone }) => (
+            <article className={styles.card} data-tone={tone} key={title}>
               <span className={styles.icon} aria-hidden="true">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
                   <path d={icon} />
