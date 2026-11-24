@@ -11,6 +11,16 @@ export const metadata: Metadata = {
   description: "Save together, follow an agreed payout order and track your contributions with Ajowa.",
 };
 
+const rotationSteps = [
+  "Create Your Circle",
+  "Define the Contribution Arrangement",
+  "Establish the Payout Order",
+  "Invite Members",
+  "Members Make Contributions",
+  "Payouts Follow the Agreed Order",
+  "Complete the Rotation",
+];
+
 export default function RotationSavingsPage() {
   return (
     <>
@@ -62,6 +72,30 @@ export default function RotationSavingsPage() {
               width={299}
               height={597}
             />
+          </div>
+        </section>
+        <section className={styles.howItWorks} id="how-rotation-savings-works" aria-labelledby="rotation-steps-title">
+          <div className={styles.stepsLayout}>
+            <div className={styles.stepsCopy}>
+              <h2 id="rotation-steps-title">How It Works on Ajowa</h2>
+              <ol className={styles.steps}>
+                {rotationSteps.map((step) => <li key={step}>{step}</li>)}
+              </ol>
+            </div>
+            <div className={styles.stepsVisual}>
+              <Image
+                src="/images/ajowa-rotation-create.png"
+                alt="Create a Circle screen showing the contribution amount, frequency, duration and member slots"
+                width={289}
+                height={575}
+              />
+              <Image
+                src="/images/ajowa-rotation-details.png"
+                alt="Circle Details screen showing the savings circle status, payout order and contribution details"
+                width={288}
+                height={576}
+              />
+            </div>
           </div>
         </section>
       </HomepageSections>
