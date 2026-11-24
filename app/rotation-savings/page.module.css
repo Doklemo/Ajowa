@@ -194,9 +194,8 @@
 
 .audienceInner {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-  align-items: start;
-  gap: clamp(32px, 6vw, 86px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3.33vw, 48px);
   max-width: 1280px;
   margin-inline: auto;
 }
@@ -259,4 +258,22 @@
   height: auto;
   margin-top: clamp(20px, 2.5vw, 36px);
   border-radius: 20px;
+}
+
+@media (min-width: 821px) {
+  .audienceIntro {
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+  }
+
+  .audiencePhoto {
+    height: calc(100% - clamp(20px, 2.5vw, 36px));
+    object-fit: cover;
+  }
+
+  .audienceGroups li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
 }
