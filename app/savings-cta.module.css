@@ -16,7 +16,7 @@
 }
 
 .banner[data-variant="about"] {
-  --outline-color: #d5ff43;
+  --outline-color: #d3fe3a;
   background: linear-gradient(176deg, #9fcb01 33%, #405200 100%);
 }
 
@@ -78,6 +78,11 @@
   background: var(--outline-color);
   mask: url("/images/ajowa-cta-outlines.svg") center bottom / 100% 100% no-repeat;
   content: "";
+}
+
+.banner[data-variant="about"] .artwork::before {
+  inset-block-start: -8.14%;
+  mask-image: url("/images/ajowa-about-cta-outlines.svg");
 }
 
 .artwork img {
