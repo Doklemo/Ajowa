@@ -32,13 +32,8 @@ export default function CoreValues() {
   return (
     <section className={styles.section} id="core-values" aria-labelledby="core-values-title">
       <div className={styles.header}>
-        <div>
-          <p>Our Core Values</p>
-          <h2 id="core-values-title">What We Believe In</h2>
-        </div>
-        <label className={styles.pause}>
-          <input type="checkbox" /> Pause scrolling
-        </label>
+        <p>Our Core Values</p>
+        <h2 id="core-values-title">What We Believe In</h2>
       </div>
       <div className={styles.viewport} tabIndex={0} role="group" aria-label="Core values cards">
         <div className={styles.track}>
