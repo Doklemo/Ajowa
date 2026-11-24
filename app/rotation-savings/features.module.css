@@ -115,6 +115,15 @@
   color: inherit;
 }
 
+.iconGlyph {
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
 .card[data-tone="lavender"] { --card-bg: #ecebfc; --card-accent: #5140ec; }
 .card[data-tone="lime"] { --card-bg: #f4fdda; --card-accent: #637e00; }
 .card[data-tone="blue"] { --card-bg: #dfebf7; --card-accent: #0c2137; }

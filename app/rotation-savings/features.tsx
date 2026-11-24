@@ -1,4 +1,3 @@
-import Image from "next/image";
 import styles from "./features.module.css";
 
 const features = [
@@ -49,7 +48,7 @@ export default function RotationFeatures() {
           {features.map(({ title, description, icon, tone }) => (
             <article className={styles.card} data-tone={tone} key={title}>
               <span className={styles.icon} aria-hidden="true">
-                <Image src={`/images/rotation-features/${icon}.svg`} alt="" width={24} height={24} />
+                <span className={styles.iconGlyph} style={{ maskImage: `url("/images/rotation-features/${icon}.svg")` }} />
               </span>
               <h3>{title}</h3>
               <p>{description}</p>
