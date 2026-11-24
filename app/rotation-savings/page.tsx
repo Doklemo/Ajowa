@@ -136,16 +136,24 @@ export default function RotationSavingsPage() {
             <div>
               <p className={styles.rulesLabel}>Understanding Circle Rules and Responsibilities</p>
               <h2 id="rotation-rules-title">Clear Agreements Matter</h2>
+              <p className={styles.rulesDetails}>
+                Every rotation circle has its own rules, which the circle administrator sets during setup.
+                Before you join or create a circle, make sure you know when contributions are due, who
+                receives each payout, and what happens if someone misses a contribution or leaves before
+                receiving their payout. If a member fails to complete their remaining contributions after
+                receiving their payout, the circle’s default policy applies. Ajowa helps members and
+                administrators track circle activity. Each member remains responsible for their contributions,
+                and Ajowa does not guarantee that everyone will pay.
+              </p>
             </div>
-            <p className={styles.rulesDetails}>
-              Every rotation circle has its own rules, which the circle administrator sets during setup.
-              Before you join or create a circle, make sure you know when contributions are due, who
-              receives each payout, and what happens if someone misses a contribution or leaves before
-              receiving their payout. If a member fails to complete their remaining contributions after
-              receiving their payout, the circle’s default policy applies. Ajowa helps members and
-              administrators track circle activity. Each member remains responsible for their contributions,
-              and Ajowa does not guarantee that everyone will pay.
-            </p>
+            <Image
+              className={styles.rulesVisual}
+              src="/images/ajowa-rotation-rules.webp"
+              alt="Circle members reviewing a written agreement together"
+              width={1200}
+              height={900}
+              sizes="(max-width: 820px) 100vw, 50vw"
+            />
           </div>
         </section>
       </HomepageSections>
