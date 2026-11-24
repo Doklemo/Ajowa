@@ -36,6 +36,35 @@ export default function TravelGoalSavingsPage() {
             preload
           />
         </div>
+        <section className={styles.overview} aria-labelledby="travel-overview-title">
+          <div className={styles.overviewCopy}>
+            <h2 id="travel-overview-title">Save Towards Something Together</h2>
+            <div className={styles.overviewBody}>
+              <p>
+                Travel Goal Savings is a group savings arrangement designed for people who want to achieve a shared
+                financial target. Unlike rotation savings, where members receive payouts one after another, travel-goal circles
+                focus on one common target.
+              </p>
+              <p>
+                The group agrees on the amount it wants to achieve and establishes a target date. Members then contribute
+                towards that shared goal according to the circle’s agreed arrangements.
+              </p>
+              <p>
+                The accumulated funds are scheduled for lump-sum disbursement ahead of the target date. This arrangement
+                is suitable for groups that want to plan and save towards a common objective rather than receive
+                individual rotating payouts.
+              </p>
+            </div>
+          </div>
+          <div className={styles.overviewVisual}>
+            <Image
+              src="/images/ajowa-travel-circle.png"
+              alt="Ajowa’s Rwanda vacation circle showing the group’s savings progress, target date and contributions"
+              width={299}
+              height={597}
+            />
+          </div>
+        </section>
       </HomepageSections>
       <SiteFooter />
     </>
