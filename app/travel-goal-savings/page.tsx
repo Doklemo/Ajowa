@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import HomepageSections from "../homepage-sections";
 import heroStyles from "../hero.module.css";
+import stepsStyles from "../savings-steps.module.css";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
 import styles from "./page.module.css";
@@ -10,6 +11,16 @@ export const metadata: Metadata = {
   title: "Travel Goal Savings | Ajowa",
   description: "Save towards a shared financial target, track your group’s progress and work towards an agreed date.",
 };
+
+const travelSteps = [
+  "Create a Travel Goal Circle",
+  "Define Your Shared Target",
+  "Invite Members",
+  "Members Join and Participate",
+  "Contribute Towards the Goal",
+  "Track Your Progress",
+  "Work Towards Disbursement",
+];
 
 export default function TravelGoalSavingsPage() {
   return (
@@ -63,6 +74,30 @@ export default function TravelGoalSavingsPage() {
               width={299}
               height={597}
             />
+          </div>
+        </section>
+        <section className={stepsStyles.howItWorks} id="how-travel-goal-savings-works" aria-labelledby="travel-steps-title">
+          <div className={stepsStyles.stepsLayout}>
+            <div className={stepsStyles.stepsCopy}>
+              <h2 id="travel-steps-title">How It Works on Ajowa</h2>
+              <ol className={stepsStyles.steps}>
+                {travelSteps.map((step) => <li key={step}>{step}</li>)}
+              </ol>
+            </div>
+            <div className={stepsStyles.stepsVisual}>
+              <Image
+                src="/images/ajowa-travel-create.png"
+                alt="Travel Goal Circle setup showing the shared savings target and member contribution amount"
+                width={289}
+                height={575}
+              />
+              <Image
+                src="/images/ajowa-travel-members.png"
+                alt="Circle Members screen showing each member’s contribution progress"
+                width={289}
+                height={575}
+              />
+            </div>
           </div>
         </section>
       </HomepageSections>

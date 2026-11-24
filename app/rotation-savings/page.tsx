@@ -3,6 +3,7 @@ import Image from "next/image";
 import HomepageSections from "../homepage-sections";
 import heroStyles from "../hero.module.css";
 import SavingsCta from "../savings-cta";
+import stepsStyles from "../savings-steps.module.css";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
 import RotationFeatures from "./features";
@@ -84,15 +85,15 @@ export default function RotationSavingsPage() {
             />
           </div>
         </section>
-        <section className={styles.howItWorks} id="how-rotation-savings-works" aria-labelledby="rotation-steps-title">
-          <div className={styles.stepsLayout}>
-            <div className={styles.stepsCopy}>
+        <section className={stepsStyles.howItWorks} id="how-rotation-savings-works" aria-labelledby="rotation-steps-title">
+          <div className={stepsStyles.stepsLayout}>
+            <div className={stepsStyles.stepsCopy}>
               <h2 id="rotation-steps-title">How It Works on Ajowa</h2>
-              <ol className={styles.steps}>
+              <ol className={stepsStyles.steps}>
                 {rotationSteps.map((step) => <li key={step}>{step}</li>)}
               </ol>
             </div>
-            <div className={styles.stepsVisual}>
+            <div className={stepsStyles.stepsVisual}>
               <Image
                 src="/images/ajowa-rotation-create.png"
                 alt="Create a Circle screen showing the contribution amount, frequency, duration and member slots"
