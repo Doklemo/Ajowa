@@ -252,3 +252,11 @@
     max-width: 680px;
   }
 }
+
+.audiencePhoto {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: clamp(20px, 2.5vw, 36px);
+  border-radius: 20px;
+}

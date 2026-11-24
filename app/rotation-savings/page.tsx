@@ -113,6 +113,13 @@ export default function RotationSavingsPage() {
             <div className={styles.audienceIntro}>
               <p>Who Is Rotation Savings For?</p>
               <h2 id="rotation-audience-title">A Practical Option for Groups That Want to Save Together</h2>
+              <Image
+                className={styles.audiencePhoto}
+                src="/images/ajowa-rotation-group.webp"
+                alt="Four people planning their group savings together using a phone and notebook"
+                width={1200}
+                height={800}
+              />
             </div>
             <ul className={styles.audienceGroups}>
               {savingsGroups.map(([title, description]) => (
