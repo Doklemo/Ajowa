@@ -43,7 +43,7 @@ export default function RotationFeatures() {
   return (
     <section className={styles.section} id="rotation-savings-features" aria-labelledby="rotation-features-title">
       <div className={styles.inner}>
-        <h2 id="rotation-features-title">Features of Rotation Savings</h2>
+        <h2 id="rotation-features-title">Features of<br /> Rotation Savings</h2>
         <div className={styles.grid}>
           {features.map(({ title, description, icon, tone }) => (
             <article className={styles.card} data-tone={tone} key={title}>
