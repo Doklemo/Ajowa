@@ -14,6 +14,29 @@ export const metadata: Metadata = {
   description: "Save towards a shared financial target, track your group’s progress and work towards an agreed date.",
 };
 
+const arrangements = [
+  {
+    title: "Rotation Savings",
+    points: [
+      "Designed for groups where members take turns receiving the pooled contribution.",
+      "Has a fixed member count.",
+      "Uses a predetermined payout order.",
+      "Each cycle has one scheduled payout recipient.",
+      "Continues according to the agreed rotation.",
+    ],
+  },
+  {
+    title: "Travel Goal Savings",
+    points: [
+      "Designed for groups working towards one shared financial target.",
+      "Has a defined target amount and target date.",
+      "Focuses on collective progress.",
+      "Does not use a rotating payout order.",
+      "Provides for a lump-sum disbursement ahead of the target date.",
+    ],
+  },
+];
+
 const sharedGoals = [
   ["Group Travel", "Plan and save towards a holiday or group trip."],
   ["Family Plans", "Organise contributions towards a shared family objective."],
@@ -138,6 +161,23 @@ export default function TravelGoalSavingsPage() {
               <p className={audienceStyles.agreement}>The specific goal and financial arrangements should be agreed upon by the members before participating.</p>
             </div>
           </div>
+        </section>
+        <section className={styles.comparison} id="travel-goal-vs-rotation-savings" aria-labelledby="savings-comparison-title">
+          <h2 id="savings-comparison-title">Which Savings Arrangement Is Right for Your Group?</h2>
+          <div className={styles.comparisonGrid}>
+            {arrangements.map(({ title, points }) => (
+              <article className={styles.comparisonCard} key={title}>
+                <h3>{title}</h3>
+                <ul>
+                  {points.map((point) => <li key={point}>{point}</li>)}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <p className={styles.comparisonSummary}>
+            Both options provide a structured way to organise group contributions.
+            The best choice depends on what your group wants to achieve.
+          </p>
         </section>
       </HomepageSections>
       <SiteFooter />

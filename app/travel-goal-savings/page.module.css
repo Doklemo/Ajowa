@@ -126,3 +126,70 @@
     max-width: 680px;
   }
 }
+
+.comparison {
+  width: min(1280px, calc(100% - 2 * clamp(24px, 5.56vw, 80px)));
+  margin-inline: auto;
+  padding-block: clamp(48px, 5.56vw, 80px);
+  color: #1b2637;
+}
+
+.comparison h2 {
+  max-width: 760px;
+  margin: 0 auto clamp(28px, 3.33vw, 48px);
+  font-size: clamp(32px, 3.33vw, 48px);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.comparisonGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.comparisonCard {
+  padding: clamp(24px, 3vw, 44px);
+  border-radius: 24px;
+  background: #eeedfd;
+  color: #342c86;
+}
+
+.comparisonCard + .comparisonCard {
+  background: #fff0e6;
+  color: #7c2d15;
+}
+
+.comparisonCard h3 {
+  margin: 0 0 20px;
+  font-size: clamp(22px, 2vw, 28px);
+  line-height: 1.25;
+}
+
+.comparisonCard ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-inline-start: 1.2em;
+  color: #435168;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.comparisonSummary {
+  max-width: 740px;
+  margin: 28px auto 0;
+  color: #435168;
+  font-size: 17px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .comparisonGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
