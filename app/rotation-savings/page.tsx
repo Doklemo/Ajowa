@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import HomepageSections from "../homepage-sections";
 import heroStyles from "../hero.module.css";
+import SavingsCta from "../savings-cta";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
 import RotationFeatures from "./features";
@@ -156,6 +157,7 @@ export default function RotationSavingsPage() {
             />
           </div>
         </section>
+        <SavingsCta variant="rotation" />
       </HomepageSections>
       <SiteFooter />
     </>
