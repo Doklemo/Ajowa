@@ -1,0 +1,137 @@
+.section {
+  padding: clamp(48px, 5.56vw, 80px) clamp(24px, 5.56vw, 80px);
+  color: #1b2637;
+}
+
+.inner {
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+.inner h2 {
+  margin: 0 0 clamp(28px, 3.33vw, 48px);
+  font-size: clamp(32px, 3.33vw, 48px);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.featured,
+.card {
+  padding: clamp(20px, 2.22vw, 32px);
+  border-radius: 24px;
+}
+
+.featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 32px;
+  background: linear-gradient(135deg, #0b2139, #1b3358);
+  color: white;
+}
+
+.featured h3,
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+
+.featured h3 {
+  font-size: clamp(26px, 2.5vw, 36px);
+}
+
+.featured p,
+.card p {
+  margin: 0;
+  color: #435168;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.featured p {
+  color: #e0e9f5;
+}
+
+.preview {
+  padding: clamp(16px, 2vw, 28px);
+  border-radius: 16px;
+  background: white;
+  color: #17263b;
+}
+
+.previewHeading,
+.previewDetails {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.previewHeading strong {
+  color: #5140dc;
+  font-size: 24px;
+}
+
+.previewDetails {
+  color: #435168;
+  font-size: 14px;
+}
+
+.progressTrack {
+  height: 8px;
+  margin-block: 12px;
+  border-radius: 999px;
+  background: #eceafa;
+}
+
+.progressTrack span {
+  display: block;
+  width: 70%;
+  height: 100%;
+  border-radius: inherit;
+  background: #5140dc;
+}
+
+.card {
+  background: #fff4ef;
+  border: 1px solid #f8e1d7;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  background: #ffe2d6;
+  color: #9e3012;
+}
+
+@media (max-width: 920px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .grid,
+  .featured {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .featured {
+    gap: 24px;
+  }
+}

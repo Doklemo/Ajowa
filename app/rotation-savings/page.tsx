@@ -4,6 +4,7 @@ import HomepageSections from "../homepage-sections";
 import heroStyles from "../hero.module.css";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
+import RotationFeatures from "./features";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -98,6 +99,7 @@ export default function RotationSavingsPage() {
             </div>
           </div>
         </section>
+        <RotationFeatures />
       </HomepageSections>
       <SiteFooter />
     </>
