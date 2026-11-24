@@ -12,7 +12,7 @@
 
 .heroCopy h1,
 .faq h2,
-.contact h2 {
+.contactCopy h2 {
   margin: 0;
   font-size: clamp(32px, 4.2vw, 62px);
   font-weight: 650;
@@ -66,7 +66,7 @@
 }
 
 .faq h2,
-.contact h2 {
+.contactCopy h2 {
   font-size: clamp(32px, 3.33vw, 48px);
   text-wrap: initial;
 }
@@ -103,11 +103,6 @@
   letter-spacing: -0.025em;
 }
 
-.contact {
-  padding: clamp(16px, 3.5vw, 52px);
-  background: linear-gradient(#b7d8ef, #277aca);
-}
-
 .contactLayout {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -124,7 +119,7 @@
   color: white;
 }
 
-.contact .contactCopy h2 {
+.contactCopy h2 {
   font-size: clamp(42px, 5.9vw, 88px);
   line-height: 1.04;
   text-wrap: balance;

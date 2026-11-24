@@ -56,7 +56,7 @@ export default function FaqsContactPage() {
             </div>
           </div>
         </section>
-        <section id="contact-ajowa" className={styles.contact} aria-labelledby="contact-heading">
+        <section id="contact-ajowa" aria-labelledby="contact-heading">
           <div className={styles.contactLayout}>
             <div className={styles.contactCopy}>
               <h2 id="contact-heading">We&apos;re Here to Help.</h2>
