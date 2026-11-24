@@ -52,14 +52,12 @@
   color: #302472;
 }
 
-.faq,
-.contact {
+.faq {
   padding: clamp(48px, 5.56vw, 80px) clamp(24px, 5.56vw, 80px);
   color: #1b2637;
 }
 
-.faqLayout,
-.contactLayout {
+.faqLayout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   gap: clamp(28px, 5vw, 72px);
@@ -80,7 +78,7 @@
 }
 
 .topics a,
-.contactCopy a {
+.supportDetails a {
   color: #4033bb;
   text-underline-offset: 3px;
 }
@@ -106,27 +104,56 @@
 }
 
 .contact {
-  background: #f0edfd;
+  padding: clamp(16px, 3.5vw, 52px);
+  background: linear-gradient(#b7d8ef, #277aca);
 }
 
-.contactCopy p,
-.contactCopy dd,
-.form p {
-  color: #435168;
-  line-height: 1.55;
+.contactLayout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(32px, 6vw, 88px);
+  padding: clamp(36px, 5.4vw, 80px) clamp(24px, 8vw, 118px) clamp(108px, 11vw, 170px);
+  background:
+    linear-gradient(180deg, rgb(9 52 109 / 72%), rgb(16 83 145 / 46%) 54%, transparent 94%),
+    #2479ba url("/images/ajowa-contact-landscape.webp") center bottom / cover no-repeat;
 }
 
-.contactCopy dl {
-  margin: 24px 0 0;
+.contactCopy {
+  padding-top: clamp(12px, 3.4vw, 50px);
+  color: white;
 }
 
-.contactCopy dt {
-  margin-top: 12px;
+.contact .contactCopy h2 {
+  font-size: clamp(42px, 5.9vw, 88px);
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.contactCopy p {
+  max-width: 530px;
+  margin: 16px 0 0;
+  font-size: clamp(17px, 1.45vw, 22px);
+  line-height: 1.5;
+}
+
+.supportDetails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px 24px;
+  margin: 0;
+  padding: clamp(28px, 4vw, 60px) clamp(24px, 8vw, 118px);
+  background: white;
+  color: #1b2637;
+}
+
+.supportDetails dt {
   font-weight: 650;
 }
 
-.contactCopy dd {
-  margin: 2px 0 0;
+.supportDetails dd {
+  margin: 4px 0 0;
+  color: #435168;
   overflow-wrap: anywhere;
 }
 
@@ -134,9 +161,12 @@
   display: grid;
   align-content: start;
   gap: 18px;
-  padding: clamp(18px, 3vw, 36px);
-  border-radius: 24px;
-  background: white;
+  padding: clamp(18px, 2.3vw, 34px);
+  border: 1px solid white;
+  border-radius: 18px;
+  background: #fff;
+  color: #1b2637;
+  box-shadow: 0 0 0 10px rgb(225 247 255 / 38%), 0 12px 34px rgb(12 49 96 / 24%);
 }
 
 .fields {
@@ -171,7 +201,10 @@
 }
 
 .form button {
-  justify-self: start;
+  width: 100%;
+  min-height: 52px;
+  background: #d8fb00;
+  color: #162000;
 }
 
 .form button:disabled {
@@ -183,15 +216,26 @@
 }
 
 @media (max-width: 860px) {
-  .faqLayout,
-  .contactLayout {
+  .faqLayout {
     grid-template-columns: minmax(0, 1fr);
     max-width: 680px;
   }
 }
 
-@media (max-width: 540px) {
-  .fields {
+@media (max-width: 860px) {
+  .contactLayout {
     grid-template-columns: minmax(0, 1fr);
+    padding-inline: clamp(24px, 6vw, 60px);
+  }
+}
+
+@media (max-width: 540px) {
+  .fields,
+  .supportDetails {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .supportDetails {
+    row-gap: 16px;
   }
 }

@@ -62,17 +62,23 @@ export default function FaqsContactPage() {
               <h2 id="contact-heading">We&apos;re Here to Help.</h2>
               <p>Do you have a question about creating a savings circle, joining an existing one, making contributions or using the Ajowa platform?</p>
               <p>Send us a message and our team will get back to you.</p>
-              <dl>
-                <dt>Email</dt>
-                <dd>{supportEmail ? <a href={`mailto:${supportEmail}`}>{supportEmail}</a> : "To be confirmed"}</dd>
-                <dt>Support Channel</dt>
-                <dd>{supportChannel || "To be confirmed"}</dd>
-                <dt>Support Hours</dt>
-                <dd>{supportHours || "To be confirmed"}</dd>
-              </dl>
             </div>
             <ContactForm endpoint={process.env.NEXT_PUBLIC_AJOWA_SUPPORT_FORM_ENDPOINT} />
           </div>
+          <dl className={styles.supportDetails}>
+            <div>
+              <dt>Email</dt>
+              <dd>{supportEmail ? <a href={`mailto:${supportEmail}`}>{supportEmail}</a> : "To be confirmed"}</dd>
+            </div>
+            <div>
+              <dt>Support Channel</dt>
+              <dd>{supportChannel || "To be confirmed"}</dd>
+            </div>
+            <div>
+              <dt>Support Hours</dt>
+              <dd>{supportHours || "To be confirmed"}</dd>
+            </div>
+          </dl>
         </section>
         <SavingsCta variant="faq" />
       </HomepageSections>
