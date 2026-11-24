@@ -52,9 +52,11 @@ export default function SavingsOptions() {
                     <ul className={styles.features}>
                       {features.map((feature) => <li key={feature}>{feature}</li>)}
                     </ul>
-                    <button type="button" className={styles.cta} disabled>
-                      {isRotation ? "Explore Rotation Savings" : "Explore Travel-goal Savings"}
-                    </button>
+                    {isRotation ? (
+                      <a className={styles.cta} href="/rotation-savings">Explore Rotation Savings</a>
+                    ) : (
+                      <button type="button" className={styles.cta} disabled>Explore Travel-goal Savings</button>
+                    )}
                   </div>
                 </div>
                 <div className={styles.visual}>
