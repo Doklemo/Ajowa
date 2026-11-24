@@ -60,6 +60,30 @@ export default function AboutAjowaPage() {
             height={648}
           />
         </section>
+        <section className={styles.purpose} id="mission-and-vision" aria-label="Mission and vision">
+          <div className={styles.purposeGrid}>
+            <article className={`${styles.purposeCard} ${styles.mission}`}>
+              <p className={styles.purposeLabel}>Our Mission</p>
+              <h2>Making Group Savings Easier to Organise and Manage</h2>
+              <p className={styles.purposeBody}>
+                Our mission is to provide a structured digital platform that helps individuals
+                and communities organise group savings, manage contributions and work towards
+                shared financial goals. We want to make group savings easier to understand,
+                easier to manage and more transparent for everyone involved.
+              </p>
+            </article>
+            <article className={`${styles.purposeCard} ${styles.vision}`}>
+              <p className={styles.purposeLabel}>Our Vision</p>
+              <h2>A Better Way for People to Achieve Financial Goals Together</h2>
+              <p className={styles.purposeBody}>
+                We envision a future where individuals and communities can organise their savings
+                goals through accessible digital tools. A future where group savings arrangements
+                are easier to establish, contribution records are easier to follow and members
+                have better visibility into their financial commitments.
+              </p>
+            </article>
+          </div>
+        </section>
       </HomepageSections>
       <SiteFooter />
     </>
