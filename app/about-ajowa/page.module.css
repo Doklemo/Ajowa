@@ -86,7 +86,8 @@
   text-transform: uppercase;
 }
 
-.story h2 {
+.story h2,
+.difference h2 {
   max-width: 520px;
   margin: 0;
   color: #1b2637;
@@ -175,5 +176,61 @@
   .purposeGrid {
     grid-template-columns: minmax(0, 1fr);
     max-width: 680px;
+  }
+}
+
+.difference {
+  background: #f5f7fa;
+  padding: clamp(48px, 5.56vw, 80px) clamp(24px, 5.56vw, 80px);
+}
+
+.differenceInner {
+  display: grid;
+  grid-template-columns: minmax(0, 540fr) minmax(0, 602fr);
+  align-items: center;
+  gap: clamp(40px, 8.9vw, 128px);
+  box-sizing: border-box;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline-end: 10px;
+}
+
+.difference h2 {
+  max-width: 100%;
+}
+
+.difference .storyBody {
+  margin-top: clamp(24px, 3.6vw, 52px);
+}
+
+.differenceVisual {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  justify-items: center;
+  padding-bottom: 21px;
+}
+
+.differenceVisual::before {
+  position: absolute;
+  z-index: -1;
+  inset: 12.76% 0 0;
+  border-radius: 16px;
+  background: linear-gradient(#0b2139 34%, #194a80);
+  content: "";
+}
+
+.differenceVisual img {
+  display: block;
+  width: min(66%, 289px);
+  height: auto;
+}
+
+@media (max-width: 920px) {
+  .differenceInner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+    max-width: 680px;
+    padding-inline-end: 0;
   }
 }

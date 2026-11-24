@@ -86,6 +86,32 @@ export default function AboutAjowaPage() {
           </div>
         </section>
         <CoreValues />
+        <section className={styles.difference} id="what-makes-ajowa-different" aria-labelledby="difference-title">
+          <div className={styles.differenceInner}>
+            <div>
+              <p className={styles.storyLabel}>What Makes Ajowa Different?</p>
+              <h2 id="difference-title">More Than Just a Place to Track Contributions</h2>
+              <p className={styles.storyBody}>
+                Ajowa is designed around the complete group savings experience. It does not simply
+                provide a place to record payments. It supports the different stages of organising
+                and managing a savings circle. From account registration and identity verification
+                to circle creation, invitations, contribution tracking, payout monitoring and
+                administration, Ajowa brings these activities together within one digital platform.
+                Users can choose the savings arrangement that suits their group, while circle
+                administrators have access to tools that help them manage membership and monitor
+                activity.
+              </p>
+            </div>
+            <div className={styles.differenceVisual}>
+              <Image
+                src="/images/ajowa-circles.png"
+                alt="Ajowa Circles screen showing rotation savings and travel goal savings circles"
+                width={289}
+                height={606}
+              />
+            </div>
+          </div>
+        </section>
       </HomepageSections>
       <SiteFooter />
     </>
