@@ -8,7 +8,7 @@ const groups: { title: string; links: FooterLink[] }[] = [
   { title: "Explore", links: [
     { label: "Home", href: "/" },
     { label: "About Ajowa", href: "/about-ajowa" },
-    { label: "FAQs & Contact", href: "/#faqs" },
+    { label: "FAQs & Contact", href: "/faqs-contact/" },
   ] },
   { title: "Saving Options", links: [
     { label: "Rotation Savings", href: "/rotation-savings" },

@@ -14,6 +14,10 @@ const content = {
     title: "Whatever the Goal, Start with a Plan.",
     description: "Bring your group together and start working towards a shared financial target.",
   },
+  faq: {
+    title: "Ready to Make Saving Together Easier?",
+    description: "Join a savings circle, organise your own group or start working towards a shared financial goal. Your next step starts with Ajowa.",
+  },
   about: {
     title: "Let’s Make Saving Together Easier",
     description: "Whether you are starting a savings circle with people you already know or looking to participate in an available community circle, Ajowa gives you a structured way to get started.",
