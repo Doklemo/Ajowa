@@ -45,17 +45,6 @@ export default function RotationFeatures() {
       <div className={styles.inner}>
         <h2 id="rotation-features-title">Features of Rotation Savings</h2>
         <div className={styles.grid}>
-          <article className={styles.featured}>
-            <div>
-              <h3>Progress Indicators</h3>
-              <p>Members can view progress towards the next payout, alongside relevant member and completed-round information.</p>
-            </div>
-            <div className={styles.preview} aria-hidden="true">
-              <div className={styles.previewHeading}><span>Next payout progress</span><strong>70%</strong></div>
-              <div className={styles.progressTrack}><span /></div>
-              <div className={styles.previewDetails}><span>10 members</span><span>7 of 10 rounds completed</span></div>
-            </div>
-          </article>
           {features.map(({ title, description, icon, tone }) => (
             <article className={styles.card} data-tone={tone} key={title}>
               <span className={styles.icon} aria-hidden="true">
@@ -67,6 +56,17 @@ export default function RotationFeatures() {
               <p>{description}</p>
             </article>
           ))}
+          <article className={styles.featured}>
+            <div>
+              <h3>Progress Indicators</h3>
+              <p>Members can view progress towards the next payout, alongside relevant member and completed-round information.</p>
+            </div>
+            <div className={styles.preview} aria-hidden="true">
+              <div className={styles.previewHeading}><span>Next payout progress</span><strong>70%</strong></div>
+              <div className={styles.progressTrack}><span /></div>
+              <div className={styles.previewDetails}><span>10 members</span><span>7 of 10 rounds completed</span></div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
