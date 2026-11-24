@@ -136,15 +136,16 @@ export default function RotationSavingsPage() {
             <div>
               <p className={styles.rulesLabel}>Understanding Circle Rules and Responsibilities</p>
               <h2 id="rotation-rules-title">Clear Agreements Matter</h2>
-              <p className={styles.rulesLead}>Every rotation circle operates according to its own agreed arrangements.</p>
             </div>
-            <div className={styles.rulesDetails}>
-              <p>Before joining or creating a circle, members should understand the contribution schedule, payout order, default-handling policy and exit policy.</p>
-              <p>The circle administrator establishes these policies during setup.</p>
-              <p>If a member misses a contribution or chooses to leave before receiving their payout, the applicable circle policy determines how the situation is handled.</p>
-              <p>A member who has already received a rotation payout but does not complete their remaining contributions is treated under the circle’s default-handling policy.</p>
-              <p className={styles.rulesNote}>Ajowa provides tools to help members and administrators monitor activity, but it does not guarantee that every member will meet their financial commitments.</p>
-            </div>
+            <p className={styles.rulesDetails}>
+              Every rotation circle has its own rules, which the circle administrator sets during setup.
+              Before you join or create a circle, make sure you know when contributions are due, who
+              receives each payout, and what happens if someone misses a contribution or leaves before
+              receiving their payout. If a member fails to complete their remaining contributions after
+              receiving their payout, the circle’s default policy applies. Ajowa helps members and
+              administrators track circle activity. Each member remains responsible for their contributions,
+              and Ajowa does not guarantee that everyone will pay.
+            </p>
           </div>
         </section>
       </HomepageSections>
