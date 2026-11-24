@@ -5,6 +5,7 @@ import heroStyles from "../hero.module.css";
 import stepsStyles from "../savings-steps.module.css";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
+import TravelFeatures from "./features";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -100,6 +101,7 @@ export default function TravelGoalSavingsPage() {
             </div>
           </div>
         </section>
+        <TravelFeatures />
       </HomepageSections>
       <SiteFooter />
     </>

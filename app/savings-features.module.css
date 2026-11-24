@@ -143,3 +143,21 @@
     gap: 24px;
   }
 }
+
+.featured[data-variant="travel"] {
+  background: #fff0e6;
+  color: #7c2d15;
+}
+
+.featured[data-variant="travel"] .previewHeading strong {
+  color: #a93815;
+}
+
+.featured[data-variant="travel"] .progressTrack {
+  background: #ffe6d8;
+}
+
+.featured[data-variant="travel"] .progressTrack span {
+  width: 40%;
+  background: #c54b24;
+}
