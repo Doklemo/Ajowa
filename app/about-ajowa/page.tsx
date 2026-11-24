@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import CoreValues from "./core-values";
 import HomepageSections from "../homepage-sections";
+import SavingsCta from "../savings-cta";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
 import styles from "./page.module.css";
@@ -112,6 +113,7 @@ export default function AboutAjowaPage() {
             </div>
           </div>
         </section>
+        <SavingsCta variant="about" />
       </HomepageSections>
       <SiteFooter />
     </>

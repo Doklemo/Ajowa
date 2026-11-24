@@ -1,17 +1,25 @@
 import Image from "next/image";
 import styles from "./savings-cta.module.css";
 
-export default function SavingsCta() {
+const content = {
+  home: {
+    title: "Your Next Savings Goal Starts with a Plan.",
+    description: "Bring your people together, choose your savings arrangement and start working towards something meaningful. Whether you are organising a traditional rotating savings circle or planning a shared goal, Ajowa gives your group a structured way to save together.",
+  },
+  about: {
+    title: "Let’s Make Saving Together Easier",
+    description: "Whether you are starting a savings circle with people you already know or looking to participate in an available community circle, Ajowa gives you a structured way to get started.",
+  },
+};
+
+export default function SavingsCta({ variant = "home" }: { variant?: keyof typeof content }) {
+  const { title, description } = content[variant];
   return (
     <section id="get-the-app" className={styles.section} aria-labelledby="savings-cta-title">
-      <div className={styles.banner}>
+      <div className={styles.banner} data-variant={variant}>
         <div className={styles.copy}>
-          <h2 id="savings-cta-title">Your Next Savings Goal Starts with a Plan.</h2>
-          <p>
-            Bring your people together, choose your savings arrangement and start working towards
-            something meaningful. Whether you are organising a traditional rotating savings circle
-            or planning a shared goal, Ajowa gives your group a structured way to save together.
-          </p>
+          <h2 id="savings-cta-title">{title}</h2>
+          <p>{description}</p>
           <button type="button" className={styles.button} disabled>Get the App</button>
         </div>
         <div className={styles.artwork}>
