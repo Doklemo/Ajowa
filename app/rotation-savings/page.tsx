@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import HomepageSections from "../homepage-sections";
 import heroStyles from "../hero.module.css";
+import audienceStyles from "../savings-audience.module.css";
 import SavingsCta from "../savings-cta";
 import stepsStyles from "../savings-steps.module.css";
 import SiteFooter from "../site-footer";
@@ -110,20 +111,20 @@ export default function RotationSavingsPage() {
           </div>
         </section>
         <RotationFeatures />
-        <section className={styles.audience} id="who-rotation-savings-is-for" aria-labelledby="rotation-audience-title">
-          <div className={styles.audienceInner}>
-            <div className={styles.audienceIntro}>
+        <section className={audienceStyles.audience} id="who-rotation-savings-is-for" aria-labelledby="rotation-audience-title">
+          <div className={audienceStyles.audienceInner}>
+            <div className={audienceStyles.audienceIntro}>
               <p>Who Is Rotation Savings For?</p>
               <h2 id="rotation-audience-title">A Practical Option for Groups That Want to Save Together</h2>
               <Image
-                className={styles.audiencePhoto}
+                className={audienceStyles.audiencePhoto}
                 src="/images/ajowa-rotation-group.webp"
                 alt="Four people planning their group savings together using a phone and notebook"
                 width={1200}
                 height={800}
               />
             </div>
-            <ul className={styles.audienceGroups}>
+            <ul className={audienceStyles.audienceGroups}>
               {savingsGroups.map(([title, description]) => (
                 <li key={title}>
                   <h3>{title}</h3>

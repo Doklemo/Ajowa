@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import HomepageSections from "../homepage-sections";
 import heroStyles from "../hero.module.css";
+import audienceStyles from "../savings-audience.module.css";
 import stepsStyles from "../savings-steps.module.css";
 import SiteFooter from "../site-footer";
 import SiteHeader from "../site-header";
@@ -12,6 +13,14 @@ export const metadata: Metadata = {
   title: "Travel Goal Savings | Ajowa",
   description: "Save towards a shared financial target, track your group’s progress and work towards an agreed date.",
 };
+
+const sharedGoals = [
+  ["Group Travel", "Plan and save towards a holiday or group trip."],
+  ["Family Plans", "Organise contributions towards a shared family objective."],
+  ["Special Occasions", "Save towards a celebration or important group event."],
+  ["Community Projects", "Bring members together to work towards a common financial target."],
+  ["Other Shared Goals", "Create a savings arrangement around an objective that matters to your group."],
+];
 
 const travelSteps = [
   "Create a Travel Goal Circle",
@@ -102,6 +111,34 @@ export default function TravelGoalSavingsPage() {
           </div>
         </section>
         <TravelFeatures />
+        <section className={audienceStyles.audience} data-variant="travel" id="shared-savings-goals" aria-labelledby="shared-goals-title">
+          <div className={audienceStyles.audienceInner}>
+            <div className={audienceStyles.audienceIntro}>
+              <p>What Can Your Group Save Towards?</p>
+              <h2 id="shared-goals-title">Give Your Group a Goal to Work Towards</h2>
+              <p className={audienceStyles.supportingCopy}>A shared financial goal can be different for every group.</p>
+              <Image
+                className={audienceStyles.audiencePhoto}
+                src="/images/ajowa-travel-goals.webp"
+                alt="Friends planning a trip together around a map"
+                width={1200}
+                height={800}
+                sizes="(max-width: 820px) 100vw, 45vw"
+              />
+            </div>
+            <div className={audienceStyles.goals}>
+              <ul className={audienceStyles.audienceGroups}>
+                {sharedGoals.map(([title, description]) => (
+                  <li key={title}>
+                    <h3>{title}</h3>
+                    <p>{description}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className={audienceStyles.agreement}>The specific goal and financial arrangements should be agreed upon by the members before participating.</p>
+            </div>
+          </div>
+        </section>
       </HomepageSections>
       <SiteFooter />
     </>
