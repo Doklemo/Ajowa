@@ -5,7 +5,7 @@ import styles from "./hero.module.css";
 const navigation: NavigationItem[] = [
   { label: "About Ajowa", href: "/about-ajowa" },
   { label: "Rotation Savings", href: "/rotation-savings" },
-  { label: "Travel-goal Savings", href: "/#travel-goal-savings" },
+  { label: "Travel-goal Savings", href: "/travel-goal-savings" },
   { label: "FAQs & Contact", href: "/#faqs" },
 ];
 

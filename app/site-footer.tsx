@@ -12,7 +12,7 @@ const groups: { title: string; links: FooterLink[] }[] = [
   ] },
   { title: "Saving Options", links: [
     { label: "Rotation Savings", href: "/rotation-savings" },
-    { label: "Travel Goal Savings", href: "/#travel-goal-savings" },
+    { label: "Travel Goal Savings", href: "/travel-goal-savings" },
   ] },
   { title: "Legal", links: [
     { label: "Terms of Service" },

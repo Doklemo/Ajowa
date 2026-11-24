@@ -1,0 +1,66 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: clamp(680px, 55.56vw, 920px);
+  background: linear-gradient(110deg, #0b2238, #231619 65%);
+  color: white;
+}
+
+.hero > header {
+  position: relative;
+  z-index: 1;
+}
+
+.copy {
+  align-self: center;
+  width: min(42vw, 660px);
+  margin-left: clamp(24px, 5.56vw, 100px);
+  padding-block: 48px 32px;
+}
+
+.copy h1 {
+  max-width: 10.4em;
+  margin: 0;
+  font-size: clamp(36px, 3.333vw, 56px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.copy p {
+  margin: 26px 0 24px;
+  font-size: clamp(17px, 1.39vw, 22px);
+  line-height: 1.5;
+}
+
+.photo {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: 45.28%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 920px) {
+  .hero {
+    grid-template-rows: auto auto auto;
+    min-height: 0;
+  }
+
+  .copy {
+    width: auto;
+    max-width: 620px;
+    margin-inline: clamp(24px, 5.56vw, 100px);
+  }
+
+  .photo {
+    position: static;
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+    object-position: center 28%;
+  }
+}

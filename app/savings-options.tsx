@@ -55,7 +55,7 @@ export default function SavingsOptions() {
                     {isRotation ? (
                       <a className={styles.cta} href="/rotation-savings">Explore Rotation Savings</a>
                     ) : (
-                      <button type="button" className={styles.cta} disabled>Explore Travel-goal Savings</button>
+                      <a className={styles.cta} href="/travel-goal-savings">Explore Travel-goal Savings</a>
                     )}
                   </div>
                 </div>
