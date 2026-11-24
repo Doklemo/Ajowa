@@ -22,6 +22,14 @@ const rotationSteps = [
   "Complete the Rotation",
 ];
 
+const savingsGroups = [
+  ["Friends", "Organise a regular savings arrangement with people you know."],
+  ["Families", "Bring family members together around a structured contribution plan."],
+  ["Colleagues", "Create a savings circle with people who share a workplace or professional environment."],
+  ["Associations and Communities", "Coordinate contributions among members of an organised group."],
+  ["Existing Ajo and Esusu Groups", "Bring an existing rotating savings arrangement into a digital platform where contributions and payout activity can be tracked."],
+];
+
 export default function RotationSavingsPage() {
   return (
     <>
@@ -100,6 +108,22 @@ export default function RotationSavingsPage() {
           </div>
         </section>
         <RotationFeatures />
+        <section className={styles.audience} id="who-rotation-savings-is-for" aria-labelledby="rotation-audience-title">
+          <div className={styles.audienceInner}>
+            <div className={styles.audienceIntro}>
+              <p>Who Is Rotation Savings For?</p>
+              <h2 id="rotation-audience-title">A Practical Option for Groups That Want to Save Together</h2>
+            </div>
+            <ul className={styles.audienceGroups}>
+              {savingsGroups.map(([title, description]) => (
+                <li key={title}>
+                  <h3>{title}</h3>
+                  <p>{description}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
       </HomepageSections>
       <SiteFooter />
     </>
