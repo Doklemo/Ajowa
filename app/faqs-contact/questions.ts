@@ -8,7 +8,7 @@ export const groups = [
   {
     title: "Account Registration and Verification",
     entries: [
-      ["How do I create an Ajowa account?", "Visit the Ajowa PWA and follow the registration process. You will provide the required information, verify your phone number or email address and complete the required identity verification."],
+      ["How do I create an Ajowa account?", "Open the Ajowa Mobile App and follow the registration process. You will provide the required information, verify your phone number or email address and complete the required identity verification."],
       ["Why does Ajowa require identity verification?", "Identity verification helps establish the identity of users participating in savings circles. The Phase 1 verification process includes BVN or NIN checks through the platform's identity verification provider."],
       ["Can I create a savings circle immediately after registering?", "You must complete the required account verification before creating a savings circle or participating in the platform's verified-user activities."],
     ],
@@ -28,7 +28,7 @@ export const groups = [
   {
     title: "Contributions and Payments",
     entries: [
-      ["How do members make contributions?", "Members follow the payment instructions provided within their circle in the Ajowa PWA. Contribution payments are processed through the platform's integrated payment infrastructure."],
+      ["How do members make contributions?", "Members follow the payment instructions provided within their circle in the Ajowa Mobile App. Contribution payments are processed through the platform's integrated payment infrastructure."],
       ["Can I see whether my contribution was successful?", "Yes. The platform provides payment status information, including pending, paid, failed and late statuses where applicable. Members can also access relevant contribution records and receipts."],
       ["What happens if a payment fails?", "The platform provides a payment retry process within the applicable grace period and retry limits. If the issue continues, members should use the available support channel for assistance."],
       ["Can I contribute before the scheduled due date?", "The platform supports early or scheduled pay-ins where the circle's arrangements and payment process permit them."],

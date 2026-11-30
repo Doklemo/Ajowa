@@ -1,7 +1,7 @@
 export const generalQuestions = [
   {
     question: "What is Ajowa?",
-    answer: "Ajowa is a digital platform that helps individuals and groups organise and manage savings circles. It supports two types of savings arrangements: Rotation Savings and Travel Goal Savings. Through the Ajowa PWA, users can create or join circles, manage contributions, monitor progress and follow payout activity.",
+    answer: "Ajowa is a digital platform that helps individuals and groups organise and manage savings circles. It supports two types of savings arrangements: Rotation Savings and Travel Goal Savings. Through the Ajowa Mobile App, users can create or join circles, manage contributions, monitor progress and follow payout activity.",
   },
   {
     question: "What is Ajo or Esusu?",
@@ -9,7 +9,7 @@ export const generalQuestions = [
   },
   {
     question: "Is Ajowa a mobile app?",
-    answer: "Ajowa is a Progressive Web App (PWA). You can access it through a compatible web browser. It is designed to provide a mobile-friendly experience without requiring a traditional native app download from an app store.",
+    answer: "Yes. You can use the Ajowa Mobile App to create or join a savings circle, make contributions and track progress from your phone.",
   },
   {
     question: "What can I do on the Ajowa platform?",
