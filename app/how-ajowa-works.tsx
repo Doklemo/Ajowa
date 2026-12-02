@@ -13,6 +13,8 @@ const steps = [
   ["Complete Your Savings Cycle", "Follow the circle through its payout schedule or shared target, then review the circle’s completion and renewal options.", "Withdrawal confirmation in the Ajowa app"],
 ];
 
+const previewHeights = [1198, 1199, 1197, 1198, 577, 1198];
+
 export default function HowAjowaWorks() {
   const [activeStep, setActiveStep] = useState(0);
   const preview = (
@@ -20,8 +22,8 @@ export default function HowAjowaWorks() {
       key={activeStep}
       src={`/images/how-ajowa-works-${activeStep + 1}.png`}
       alt={steps[activeStep][2]}
-      width={299}
-      height={activeStep === 4 ? 577 : 597}
+      width={activeStep === 4 ? 299 : 578}
+      height={previewHeights[activeStep]}
     />
   );
 

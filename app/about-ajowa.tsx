@@ -20,10 +20,10 @@ export default function AboutAjowa() {
       </div>
       <div className={styles.visual}>
         <Image
-          src="/images/ajowa-introduction.png"
+          src="/images/ajowa-introduction-dashboard.png"
           alt="Ajowa app dashboard showing contributions and savings circles"
-          width={289}
-          height={590}
+          width={578}
+          height={1199}
         />
       </div>
     </section>
