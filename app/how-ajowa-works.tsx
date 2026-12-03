@@ -5,7 +5,7 @@ import { useState } from "react";
 import styles from "./how-ajowa-works.module.css";
 
 const steps = [
-  ["Create Your Account", "Open the Ajowa Mobile App, register with your details and complete the required identity verification.", "Ajowa welcome screen with the create account button"],
+  ["Create Your Account", "Open the Ajowa Mobile App, register with your details and complete the required identity verification.", "Ajowa welcome screen: Each member receives their payout on the set date."],
   ["Create or Join a Circle", "Start your own savings circle or browse available public circles. You can also join a private circle through an invitation link or code.", "Ajowa dashboard with options to create or join a circle"],
   ["Agree on the Savings Arrangement", "For a rotation circle, members follow the agreed contribution amount, frequency and payout order. For a travel-goal circle, members work towards the shared target amount and target date.", "Circle creation confirmation with contribution and payout details"],
   ["Make Your Contributions", "Members make their contributions according to the agreed schedule through the available payment process.", "Circle overview with contribution details and a payment button"],
@@ -20,7 +20,7 @@ export default function HowAjowaWorks() {
   const preview = (
     <Image
       key={activeStep}
-      src={`/images/how-ajowa-works-${activeStep + 1}.png`}
+      src={activeStep === 0 ? "/images/how-ajowa-works-account.webp" : `/images/how-ajowa-works-${activeStep + 1}.png`}
       alt={steps[activeStep][2]}
       width={activeStep === 4 ? 299 : 578}
       height={previewHeights[activeStep]}
