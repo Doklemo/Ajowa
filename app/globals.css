@@ -1,3 +1,8 @@
+/* Keep first-paint overflow inside the viewport without creating a scroll container. */
+html {
+  overflow-x: clip;
+}
+
 body {
   margin: 0;
   font-family: "Manrope Variable", sans-serif;

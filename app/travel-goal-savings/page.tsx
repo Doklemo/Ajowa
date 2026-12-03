@@ -103,10 +103,10 @@ export default function TravelGoalSavingsPage() {
           </div>
           <div className={styles.overviewVisual}>
             <Image
-              src="/images/ajowa-travel-circle.png"
+              src="/images/ajowa-travel-circle-details.png"
               alt="Ajowa’s Rwanda vacation circle showing the group’s savings progress, target date and contributions"
-              width={299}
-              height={597}
+              width={578}
+              height={1198}
             />
           </div>
         </section>

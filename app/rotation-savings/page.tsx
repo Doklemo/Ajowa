@@ -79,10 +79,10 @@ export default function RotationSavingsPage() {
           </div>
           <div className={styles.overviewVisual}>
             <Image
-              src="/images/ajowa-rotation-circle.png"
+              src="/images/how-ajowa-works-4.png"
               alt="Ajowa Circle Details screen showing contribution progress, circle rules and payout details"
-              width={299}
-              height={597}
+              width={578}
+              height={1198}
             />
           </div>
         </section>
