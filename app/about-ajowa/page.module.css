@@ -3,8 +3,8 @@
   isolation: isolate;
   display: grid;
   grid-template-rows: auto 1fr auto;
-  min-height: clamp(680px, 55.56vw, 920px);
-  background: linear-gradient(174deg, #0b2139 34%, #423ec5 100%);
+  min-height: clamp(680px, 55.5556vw, 920px);
+  background: linear-gradient(174deg, #0b2139 34%, #4841cc 100%);
   color: white;
 }
 

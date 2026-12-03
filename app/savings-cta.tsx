@@ -36,10 +36,10 @@ export default function SavingsCta({ variant = "home" }: { variant?: keyof typeo
         </div>
         <div className={styles.artwork}>
           <Image
-            src="/images/ajowa-cta.png"
+            src="/images/ajowa-cta-mobile-app.png"
             alt="A hand holding a phone displaying the Ajowa savings dashboard"
-            width={552}
-            height={430}
+            width={1104}
+            height={1027}
           />
         </div>
       </div>

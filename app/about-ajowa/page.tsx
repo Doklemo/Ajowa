@@ -29,10 +29,10 @@ export default function AboutAjowaPage() {
           </div>
           <Image
             className={styles.photo}
-            src="/images/ajowa-about-hero.png"
+            src="/images/ajowa-about-hero-app-preview.webp"
             alt="A person holding a phone displaying the Ajowa savings dashboard"
-            width={748}
-            height={799}
+            width={2048}
+            height={1516}
             preload
           />
         </div>
@@ -105,10 +105,10 @@ export default function AboutAjowaPage() {
             </div>
             <div className={styles.differenceVisual}>
               <Image
-                src="/images/ajowa-circles.png"
+                src="/images/ajowa-circles-mobile.png"
                 alt="Ajowa Circles screen showing rotation savings and travel goal savings circles"
-                width={289}
-                height={606}
+                width={578}
+                height={1198}
               />
             </div>
           </div>
