@@ -13,9 +13,6 @@ export const metadata: Metadata = {
   description: "Find answers about Ajowa savings circles, registration, contributions and payouts, or get in touch with support.",
 };
 
-const supportEmail = process.env.NEXT_PUBLIC_AJOWA_SUPPORT_EMAIL;
-const supportChannel = process.env.NEXT_PUBLIC_AJOWA_SUPPORT_CHANNEL;
-const supportHours = process.env.NEXT_PUBLIC_AJOWA_SUPPORT_HOURS;
 
 export default function FaqsContactPage() {
   return (
@@ -68,15 +65,7 @@ export default function FaqsContactPage() {
           <dl className={styles.supportDetails}>
             <div>
               <dt>Email</dt>
-              <dd>{supportEmail ? <a href={`mailto:${supportEmail}`}>{supportEmail}</a> : "To be confirmed"}</dd>
-            </div>
-            <div>
-              <dt>Support Channel</dt>
-              <dd>{supportChannel || "To be confirmed"}</dd>
-            </div>
-            <div>
-              <dt>Support Hours</dt>
-              <dd>{supportHours || "To be confirmed"}</dd>
+              <dd><a href="mailto:Info@ajowacircle.com">Info@ajowacircle.com</a></dd>
             </div>
             <div>
               <dt>Address</dt>
