@@ -133,9 +133,11 @@
 }
 
 .supportDetails {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 24px;
+  overflow-wrap: anywhere;
   margin: 0;
   padding: clamp(28px, 4vw, 60px) clamp(24px, 8vw, 118px);
   background: white;
@@ -149,7 +151,6 @@
 .supportDetails dd {
   margin: 4px 0 0;
   color: #435168;
-  overflow-wrap: anywhere;
 }
 
 .form {
@@ -225,12 +226,7 @@
 }
 
 @media (max-width: 540px) {
-  .fields,
-  .supportDetails {
+  .fields {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .supportDetails {
-    row-gap: 16px;
   }
 }
