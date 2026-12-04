@@ -78,6 +78,10 @@ export default function FaqsContactPage() {
               <dt>Support Hours</dt>
               <dd>{supportHours || "To be confirmed"}</dd>
             </div>
+            <div>
+              <dt>Address</dt>
+              <dd>R14C, Southern View Estate, Orchid Road, Lagos State, Nigeria</dd>
+            </div>
           </dl>
         </section>
         <SavingsCta variant="faq" />
